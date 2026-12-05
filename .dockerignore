@@ -1,0 +1,10 @@
+.venv*
+venv
+data
+receipts
+preprocessed
+processed_receipts
+to_rename
+original_repo_files
+.env
+.git

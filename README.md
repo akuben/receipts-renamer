@@ -1,0 +1,13 @@
+# CV Receipt Renaming Tool
+
+Takes in receipt images in .png, .jpg etc format in `/data/input` and uses an OpenAI vision model to rename receipts into `YYYYMMDD-price-vendor.ext` format and returns renamed receipt image files in `/data/output`.
+
+## To use:
+
+Create a .env file containing your OpenAI API key in the format 'OPENAI_API_KEY=your_key'
+
+Place receipts to rename in `/data/input`, navigate to the working directory and execute
+
+`docker build -t receipt-renamer .`
+
+`docker run --env-file .env -v "$(pwd)/data:/data" receipt-renamer`
