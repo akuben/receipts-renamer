@@ -1,4 +1,4 @@
-# CV Receipt Renaming Tool
+# Computer Vision Receipt Renaming Tool
 
 Takes in receipt images in .png, .jpg etc format in `/data/input` and uses an OpenAI vision model to rename receipts into `YYYYMMDD-price-vendor.ext` format and returns renamed receipt image files in `/data/output`.
 
